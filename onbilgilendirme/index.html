@@ -1,1 +1,556 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zikirmatik Digital - Abonelik Ön Bilgilendirme Formu / Pre-Information Form</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f1;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 3rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .page-wrap {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .lang-nav {
+      position: sticky;
+      top: 0.75rem;
+      z-index: 20;
+      display: flex;
+      gap: 0.6rem;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.45rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+    }
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 0.55rem 1.35rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .lang-btn:hover {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .lang-btn.is-active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .card {
+      scroll-margin-top: 5.2rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem 2rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card + .card {
+      margin-top: 2rem;
+    }
+    .card.is-highlighted {
+      border-color: var(--accent);
+      box-shadow: 0 8px 28px rgba(15, 118, 110, 0.14);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    h2 {
+      margin: 0.4rem 0 0.75rem;
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+    h3 {
+      margin: 2rem 0 0.75rem;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+    p {
+      margin: 0.65rem 0;
+    }
+    ul {
+      margin: 0.5rem 0 1rem;
+      padding-left: 1.4rem;
+    }
+    li {
+      margin: 0.35rem 0;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      word-break: break-word;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0 1.25rem;
+      font-size: 0.96rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.7rem 0.9rem;
+      text-align: left;
+    }
+    th {
+      background: var(--bg);
+      color: var(--text);
+      font-weight: 700;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .info-box {
+      background: var(--bg);
+      border-left: 4px solid var(--accent);
+      padding: 0.9rem 1.1rem;
+      border-radius: 6px;
+      margin: 1rem 0;
+    }
+    .sub-heading {
+      margin-top: 1.1rem;
+      margin-bottom: 0.35rem;
+      font-weight: 700;
+    }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .card {
+        padding: 1.5rem 1.1rem;
+      }
+      h1 {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+    <nav class="lang-nav" aria-label="Dil seçimi / Language selector">
+      <button type="button" class="lang-btn is-active" data-target="card-tr" aria-pressed="true">Türkçe</button>
+      <button type="button" class="lang-btn" data-target="card-en" aria-pressed="false">İngilizce</button>
+    </nav>
 
+    <!-- TÜRKÇE KART -->
+    <article id="card-tr" class="card is-highlighted" lang="tr">
+      <header>
+        <h1>ZİKİRMATİK DIGITAL</h1>
+        <h2>ABONELİK ÖN BİLGİLENDİRME FORMU</h2>
+        <p class="meta"><strong>Son güncelleme:</strong> 20.12.2026</p>
+      </header>
+
+      <section aria-labelledby="tr-sec-1">
+        <h3 id="tr-sec-1">1. Hizmet Sağlayıcı Bilgileri</h3>
+        <div class="info-box">
+          <p><strong>Hizmet Sağlayıcı:</strong> İbrahim Soner KAYMAZ</p>
+          <p><strong>Uygulama:</strong> Zikirmatik Digital</p>
+          <p><strong>E-posta:</strong> <a href="mailto:ibosoner@gmail.com">ibosoner@gmail.com</a></p>
+          <p><strong>UETS (Elektronik Tebligat Adresi):</strong> 17913-19349-70691</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="tr-sec-2">
+        <h3 id="tr-sec-2">2. Abonelik Hizmetinin Konusu</h3>
+        <p>Zikirmatik Digital uygulaması içerisinde kullanıcılara Kalp, Tesbih, Gümüş ve Altın olmak üzere dört farklı ücretli abonelik paketi sunulmaktadır.</p>
+        <p>Abonelik satın alan kullanıcılar, seçtikleri paketin kapsamındaki ek özelliklerden ve ayrıcalıklardan yararlanabilir.</p>
+        <p>Paketlerin kapsamı ve özellikleri, satın alma öncesinde uygulama içerisindeki ilgili rozet bilgilendirme ekranında gösterilir.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-3">
+        <h3 id="tr-sec-3">3. Abonelik Paketleri ve Fiyatları</h3>
+        <p>Uygulamada sunulan abonelik paketlerinin mevcut aylık fiyatları şöyledir:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Abonelik Paketi</th>
+              <th>Aylık Fiyat</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Kalp Rozeti</td>
+              <td>25 TL / Ay</td>
+            </tr>
+            <tr>
+              <td>Tesbih Rozeti</td>
+              <td>50 TL / Ay</td>
+            </tr>
+            <tr>
+              <td>Gümüş Rozeti</td>
+              <td>75 TL / Ay</td>
+            </tr>
+            <tr>
+              <td>Altın Rozeti</td>
+              <td>100 TL / Ay</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Yukarıdaki fiyatlar mevcut paket fiyatlarıdır.</p>
+        <p>Uygulama farklı ülkelerde de kullanılabildiğinden, satın alma sırasında geçerli olan yerel para birimi, fiyat, vergi ve ödeme koşulları Google Play ödeme ekranında gösterilir.</p>
+        <p>Satın alma işlemi sırasında Google Play ödeme ekranında gösterilen güncel fiyat ve ödeme koşulları esas alınır.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-4">
+        <h3 id="tr-sec-4">4. Abonelik Paketlerinin Özellikleri</h3>
+        <p>Abonelik paketleri kademeli avantajlar sunmaktadır.</p>
+
+        <p class="sub-heading">Kalp Rozeti</p>
+        <ul>
+          <li>Zikir ekleme sınırını kaldırır.</li>
+          <li>Zikir Listesi ekranındaki zikir silme ve düzenleme özelliklerini açar.</li>
+          <li>Zikir listesinden doğrudan zikir paylaşmayı sağlar.</li>
+          <li>Uygulamadaki reklamları kaldırır.</li>
+        </ul>
+
+        <p class="sub-heading">Tesbih Rozeti</p>
+        <ul>
+          <li>Kalp Rozeti'nin bütün avantajlarını içerir.</li>
+          <li>Çekilen zikir sayısına ilişkin düzenleme ekranındaki değişiklikleri kaydetmeyi sağlar.</li>
+          <li>Yedek kaydetme özelliğini açar.</li>
+        </ul>
+
+        <p class="sub-heading">Gümüş Rozeti</p>
+        <ul>
+          <li>Tesbih Rozeti'nin bütün avantajlarını içerir.</li>
+          <li>Grup sınırlarını kaldırır.</li>
+          <li>Zikir geçmişi özelliğini açar.</li>
+          <li>Bildirim sınırını kaldırır.</li>
+        </ul>
+
+        <p class="sub-heading">Altın Rozeti</p>
+        <ul>
+          <li>Gümüş Rozeti'nin bütün avantajlarını içerir.</li>
+          <li>Yedek geri yükleme özelliğini açar.</li>
+          <li>Uygulamanın sunduğu tüm özelliklerden yararlanma imkânı sağlar.</li>
+        </ul>
+
+        <p>Paketlerin güncel özellikleri, satın alma öncesinde uygulamadaki rozet bilgilendirme ekranında ayrıca gösterilir.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-5">
+        <h3 id="tr-sec-5">5. Ödeme ve Abonelik Süresi</h3>
+        <p>Abonelik paketleri aylık dönemler üzerinden sunulmaktadır.</p>
+        <p>Satın alma ve ödeme işlemleri Google Play ödeme altyapısı aracılığıyla gerçekleştirilir.</p>
+        <p>Kullanıcı, satın alma işlemini tamamlamadan önce Google Play ekranında gösterilen fiyatı, vergileri ve ödeme koşullarını inceleyebilir.</p>
+        <p>Abonelik ücretleri, kullanıcının Google Play hesabında tanımlı ödeme yöntemi üzerinden tahsil edilir.</p>
+        <p>Hizmet sağlayıcı, kullanıcının banka veya kredi kartı bilgilerini doğrudan almaz ve saklamaz.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-6">
+        <h3 id="tr-sec-6">6. Otomatik Yenileme</h3>
+        <p>Google Play ödeme ekranında otomatik yenileme koşulu belirtilen abonelikler, kullanıcı tarafından iptal edilmediği sürece ilgili abonelik döneminin sonunda otomatik olarak yenilenir.</p>
+        <p>Yenileme sırasında geçerli olacak ücret ve ödeme koşulları Google Play tarafından belirlenir ve kullanıcıya gösterilir.</p>
+        <p>Kullanıcı, satın alma işlemini onaylamadan önce Google Play ekranındaki yenileme bilgilerini inceleyebilir.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-7">
+        <h3 id="tr-sec-7">7. Aboneliğin İptali</h3>
+        <p>Kullanıcı, aboneliğini Google Play hesabındaki Abonelikler bölümünden istediği zaman iptal edebilir.</p>
+        <p>Aboneliğin iptal edilmesi için uygulamanın cihazdan kaldırılması yeterli değildir. Uygulamanın silinmesi aboneliği otomatik olarak sona erdirmez.</p>
+        <p>İptal işlemi, sonraki otomatik yenilemelerin durdurulmasını sağlar.</p>
+        <p>Google Play tarafından aksi belirtilmediği sürece kullanıcı, mevcut ödeme döneminin sonuna kadar satın aldığı abonelik avantajlarından yararlanmaya devam eder.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-8">
+        <h3 id="tr-sec-8">8. Hizmetin Etkinleştirilmesi ve Sunulması</h3>
+        <p>Satın alma işleminin tamamlanmasının ardından Google Play üzerinden gelen satın alma bilgileri gerekli doğrulama işlemlerinden geçirilir.</p>
+        <p>Satın alınan aboneliğin doğrulanması ve işlemin başarılı olması sonrasında ilgili rozet ve abonelik avantajları kullanıcının uygulamasında etkinleştirilir.</p>
+        <p>Ödeme işleminin beklemede olması, başarısız olması veya doğrulanamaması durumunda abonelik avantajları etkinleştirilmeyebilir.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-9">
+        <h3 id="tr-sec-9">9. Cayma Hakkı ve Ücret İadesi</h3>
+        <p>Kullanıcının cayma hakkı, ücret iadesi ve diğer tüketici hakları yürürlükteki tüketici mevzuatı çerçevesinde değerlendirilir.</p>
+        <p>Google Play üzerinden gerçekleştirilen satın alma işlemlerine ilişkin iade talepleri, Google Play'in ilgili başvuru kanalları üzerinden iletilebilir.</p>
+        <p>Cayma hakkına ilişkin istisnalar ve uygulanacak koşullar, satın alınan hizmetin niteliğine ve yürürlükteki mevzuata göre belirlenir.</p>
+        <p>Bu form veya Abonelik Sözleşmesi, kullanıcının kanundan doğan tüketici haklarını ortadan kaldırmaz veya sınırlandırmaz.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-10">
+        <h3 id="tr-sec-10">10. Şikâyet ve Başvuru Yolları</h3>
+        <p>Kullanıcı, uygulama ve abonelik hizmetleriyle ilgili talep, görüş ve şikâyetlerini aşağıdaki e-posta adresi üzerinden hizmet sağlayıcıya iletebilir:</p>
+        <p><strong>E-posta:</strong> <a href="mailto:ibosoner@gmail.com">ibosoner@gmail.com</a></p>
+        <p>Kullanıcı, yürürlükteki mevzuat kapsamında şartları ve parasal sınırları dahilinde Tüketici Hakem Heyetlerine veya Tüketici Mahkemelerine başvurabilir.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-11">
+        <h3 id="tr-sec-11">11. Kişisel Verilerin Korunması</h3>
+        <p>Kişisel verilerin işlenmesine ilişkin ayrıntılı bilgiler aşağıdaki belgelerde açıklanmaktadır:</p>
+        <ul>
+          <li><strong>Gizlilik Politikası:</strong> <a href="https://ibosoner.github.io/zikirmatik-digital/">https://ibosoner.github.io/zikirmatik-digital/</a></li>
+          <li><strong>KVKK Aydınlatma Metni:</strong> <a href="https://ibosoner.github.io/zikirmatik-digital/aydinlatmametni/">https://ibosoner.github.io/zikirmatik-digital/aydinlatmametni/</a></li>
+        </ul>
+        <p>Kullanıcı, kişisel verilerin işlenmesine ilişkin ayrıntılı bilgiye ilgili belgelerden ulaşabilir.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-12">
+        <h3 id="tr-sec-12">12. Abonelik Sözleşmesi</h3>
+        <p>Abonelik satın alma işleminin diğer koşulları, tarafların hak ve yükümlülükleri ve abonelik kullanım esasları aşağıdaki Abonelik Sözleşmesi'nde düzenlenmiştir:</p>
+        <p><strong>Abonelik Sözleşmesi:</strong> <a href="https://ibosoner.github.io/zikirmatik-digital/aboneliksozlesmesi/">https://ibosoner.github.io/zikirmatik-digital/aboneliksozlesmesi/</a></p>
+      </section>
+
+      <section aria-labelledby="tr-sec-13">
+        <h3 id="tr-sec-13">13. Ön Bilgilendirme ve Satın Alma Onayı</h3>
+        <p>Kullanıcı, abonelik satın alma işleminden önce bu formda açıklanan bilgileri inceleme ve ilgili yasal belgelere erişme imkânına sahiptir.</p>
+        <p>Kullanıcı, satın alma işlemini Google Play ödeme ekranında onaylamadan önce seçtiği paketin özelliklerini, güncel fiyatını, ödeme dönemini ve abonelik koşullarını inceleyebilir.</p>
+        <p>Satın alma işlemi, kullanıcının Google Play ödeme ekranındaki son onayı vermesiyle gerçekleştirilir.</p>
+        <p>İşbu Ön Bilgilendirme Formu, abonelik satın alma işlemi öncesinde kullanıcının bilgilendirilmesi amacıyla hazırlanmıştır.</p>
+      </section>
+
+      <footer>
+        <p>Zikirmatik Digital — Yasal Bilgilendirme</p>
+      </footer>
+    </article>
+
+    <!-- İNGİLİZCE KART -->
+    <article id="card-en" class="card" lang="en">
+      <header>
+        <h1>ZİKİRMATİK DIGITAL</h1>
+        <h2>SUBSCRIPTION PRE-INFORMATION FORM</h2>
+        <p class="meta"><strong>Last updated:</strong> 20.12.2026</p>
+      </header>
+
+      <section aria-labelledby="en-sec-1">
+        <h3 id="en-sec-1">1. Service Provider Information</h3>
+        <div class="info-box">
+          <p><strong>Service Provider:</strong> İbrahim Soner KAYMAZ</p>
+          <p><strong>Application:</strong> Zikirmatik Digital</p>
+          <p><strong>Email:</strong> <a href="mailto:ibosoner@gmail.com">ibosoner@gmail.com</a></p>
+          <p><strong>UETS (Electronic Notification Address):</strong> 17913-19349-70691</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="en-sec-2">
+        <h3 id="en-sec-2">2. Subject of the Subscription Service</h3>
+        <p>Within the Zikirmatik Digital application, users are offered four paid subscription plans: Heart (Kalp), Tasbih (Tesbih), Silver (Gümüş), and Gold (Altın).</p>
+        <p>Users who purchase a subscription may benefit from additional features and privileges within the scope of their selected plan.</p>
+        <p>The scope and features of the plans are displayed on the relevant badge information screen inside the application prior to purchase.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-3">
+        <h3 id="en-sec-3">3. Subscription Plans and Prices</h3>
+        <p>The current monthly prices for the subscription plans offered in the application are as follows:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Subscription Plan</th>
+              <th>Monthly Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Heart Badge (Kalp Rozeti)</td>
+              <td>25 TL / Month</td>
+            </tr>
+            <tr>
+              <td>Tasbih Badge (Tesbih Rozeti)</td>
+              <td>50 TL / Month</td>
+            </tr>
+            <tr>
+              <td>Silver Badge (Gümüş Rozeti)</td>
+              <td>75 TL / Month</td>
+            </tr>
+            <tr>
+              <td>Gold Badge (Altın Rozeti)</td>
+              <td>100 TL / Month</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>The prices above are current plan prices.</p>
+        <p>Because the application can be used in different countries, the local currency, price, taxes, and payment terms applicable at the time of purchase are displayed on the Google Play payment screen.</p>
+        <p>The up-to-date price and payment terms displayed on the Google Play payment screen at the time of purchase shall prevail.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-4">
+        <h3 id="en-sec-4">4. Features of the Subscription Plans</h3>
+        <p>Subscription plans offer tiered benefits.</p>
+
+        <p class="sub-heading">Heart Badge (Kalp Rozeti)</p>
+        <ul>
+          <li>Removes the dhikr addition limit.</li>
+          <li>Unlocks dhikr deletion and editing features on the Dhikr List screen.</li>
+          <li>Enables sharing dhikr directly from the dhikr list.</li>
+          <li>Removes ads from the application.</li>
+        </ul>
+
+        <p class="sub-heading">Tasbih Badge (Tesbih Rozeti)</p>
+        <ul>
+          <li>Includes all benefits of the Heart Badge.</li>
+          <li>Allows saving changes on the editing screen for the recited dhikr count.</li>
+          <li>Unlocks the backup saving feature.</li>
+        </ul>
+
+        <p class="sub-heading">Silver Badge (Gümüş Rozeti)</p>
+        <ul>
+          <li>Includes all benefits of the Tasbih Badge.</li>
+          <li>Removes group limits.</li>
+          <li>Unlocks the dhikr history feature.</li>
+          <li>Removes the notification limit.</li>
+        </ul>
+
+        <p class="sub-heading">Gold Badge (Altın Rozeti)</p>
+        <ul>
+          <li>Includes all benefits of the Silver Badge.</li>
+          <li>Unlocks the backup restore feature.</li>
+          <li>Provides access to all features offered by the application.</li>
+        </ul>
+
+        <p>Up-to-date plan features are also shown on the badge information screen inside the application prior to purchase.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-5">
+        <h3 id="en-sec-5">5. Payment and Subscription Period</h3>
+        <p>Subscription plans are offered on a monthly billing cycle.</p>
+        <p>Purchases and payments are processed through the Google Play payment infrastructure.</p>
+        <p>Before completing a purchase, the user may review the price, taxes, and payment terms shown on the Google Play screen.</p>
+        <p>Subscription fees are collected through the payment method linked to the user's Google Play account.</p>
+        <p>The service provider does not directly collect or store the user's bank or credit card details.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-6">
+        <h3 id="en-sec-6">6. Auto-Renewal</h3>
+        <p>Subscriptions for which auto-renewal is indicated on the Google Play payment screen renew automatically at the end of the relevant subscription period unless canceled by the user.</p>
+        <p>The fee and payment terms applicable upon renewal are determined by Google Play and displayed to the user.</p>
+        <p>The user may review the renewal details on the Google Play screen before confirming the purchase.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-7">
+        <h3 id="en-sec-7">7. Subscription Cancellation</h3>
+        <p>The user may cancel their subscription at any time from the Subscriptions section of their Google Play account.</p>
+        <p>Uninstalling the application from the device is not sufficient to cancel a subscription. Deleting the app does not automatically terminate the subscription.</p>
+        <p>Cancellation stops subsequent automatic renewals.</p>
+        <p>Unless otherwise stated by Google Play, the user continues to benefit from the purchased subscription features until the end of the current billing period.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-8">
+        <h3 id="en-sec-8">8. Activation and Provision of the Service</h3>
+        <p>After the purchase is completed, purchase information received from Google Play undergoes necessary verification checks.</p>
+        <p>Once the purchased subscription is verified and the transaction succeeds, the corresponding badge and subscription benefits are activated in the user's application.</p>
+        <p>If a payment is pending, fails, or cannot be verified, subscription benefits may not be activated.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-9">
+        <h3 id="en-sec-9">9. Right of Withdrawal and Refunds</h3>
+        <p>The user's right of withdrawal, refunds, and other consumer rights are evaluated within the framework of applicable consumer legislation.</p>
+        <p>Refund requests for purchases made through Google Play may be submitted through Google Play's relevant request channels.</p>
+        <p>Exceptions to the right of withdrawal and applicable conditions are determined according to the nature of the purchased service and applicable law.</p>
+        <p>This form or the Subscription Agreement does not eliminate or restrict the user's statutory consumer rights.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-10">
+        <h3 id="en-sec-10">10. Complaints and Application Channels</h3>
+        <p>Users may submit requests, feedback, and complaints regarding the application and subscription services to the service provider via the following email address:</p>
+        <p><strong>Email:</strong> <a href="mailto:ibosoner@gmail.com">ibosoner@gmail.com</a></p>
+        <p>Within the scope of applicable legislation, conditions, and monetary thresholds, users may apply to Consumer Arbitration Boards or Consumer Courts.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-11">
+        <h3 id="en-sec-11">11. Protection of Personal Data</h3>
+        <p>Detailed information regarding the processing of personal data is set out in the following documents:</p>
+        <ul>
+          <li><strong>Privacy Policy:</strong> <a href="https://ibosoner.github.io/zikirmatik-digital/">https://ibosoner.github.io/zikirmatik-digital/</a></li>
+          <li><strong>KVKK Privacy Notice:</strong> <a href="https://ibosoner.github.io/zikirmatik-digital/aydinlatmametni/">https://ibosoner.github.io/zikirmatik-digital/aydinlatmametni/</a></li>
+        </ul>
+        <p>Users can access detailed information on the processing of personal data from the respective documents.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-12">
+        <h3 id="en-sec-12">12. Subscription Agreement</h3>
+        <p>Additional terms of the subscription purchase, the rights and obligations of the parties, and the rules for using subscriptions are governed by the Subscription Agreement below:</p>
+        <p><strong>Subscription Agreement:</strong> <a href="https://ibosoner.github.io/zikirmatik-digital/aboneliksozlesmesi/">https://ibosoner.github.io/zikirmatik-digital/aboneliksozlesmesi/</a></p>
+      </section>
+
+      <section aria-labelledby="en-sec-13">
+        <h3 id="en-sec-13">13. Pre-Information and Purchase Confirmation</h3>
+        <p>Before purchasing a subscription, the user has the opportunity to review the information set out in this form and access the relevant legal documents.</p>
+        <p>Before confirming the purchase on the Google Play payment screen, the user may review the selected plan's features, current price, billing period, and subscription terms.</p>
+        <p>The purchase is completed when the user gives final confirmation on the Google Play payment screen.</p>
+        <p>This Pre-Information Form has been prepared to inform the user prior to a subscription purchase.</p>
+      </section>
+
+      <footer>
+        <p>Zikirmatik Digital — Legal Information</p>
+      </footer>
+    </article>
+  </div>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll(".lang-btn");
+      const cards = document.querySelectorAll(".card");
+      let highlightTimer = null;
+
+      function focusCard(targetId, buttonEl) {
+        const targetCard = document.getElementById(targetId);
+        if (!targetCard) return;
+
+        buttons.forEach((btn) => {
+          const active = btn === buttonEl;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-pressed", String(active));
+        });
+
+        cards.forEach((card) => card.classList.remove("is-highlighted"));
+        targetCard.classList.add("is-highlighted");
+
+        targetCard.scrollIntoView({ behavior: "smooth", block: "start" });
+
+        clearTimeout(highlightTimer);
+        highlightTimer = setTimeout(() => {
+          targetCard.classList.remove("is-highlighted");
+        }, 1600);
+      }
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          focusCard(btn.dataset.target, btn);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
