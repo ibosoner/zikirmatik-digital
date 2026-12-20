@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zikirmatik Digital - Abonelik Sözleşmesi / Subscription Agreement</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f1;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 3rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .page-wrap {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .lang-nav {
+      position: sticky;
+      top: 0.75rem;
+      z-index: 20;
+      display: flex;
+      gap: 0.6rem;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.45rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+    }
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 0.55rem 1.35rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .lang-btn:hover {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .lang-btn.is-active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .card {
+      scroll-margin-top: 5.2rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem 2rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card + .card {
+      margin-top: 2rem;
+    }
+    .card.is-highlighted {
+      border-color: var(--accent);
+      box-shadow: 0 8px 28px rgba(15, 118, 110, 0.14);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    h2 {
+      margin: 0.4rem 0 0.75rem;
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+    h3 {
+      margin: 2rem 0 0.75rem;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+    p {
+      margin: 0.65rem 0;
+    }
+    ul {
+      margin: 0.5rem 0 1rem;
+      padding-left: 1.4rem;
+    }
+    li {
+      margin: 0.35rem 0;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      word-break: break-word;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0 1.25rem;
+      font-size: 0.96rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.7rem 0.9rem;
+      text-align: left;
+    }
+    th {
+      background: var(--bg);
+      color: var(--text);
+      font-weight: 700;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .info-box {
+      background: var(--bg);
+      border-left: 4px solid var(--accent);
+      padding: 0.9rem 1.1rem;
+      border-radius: 6px;
+      margin: 1rem 0;
+    }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .card {
+        padding: 1.5rem 1.1rem;
+      }
+      h1 {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+    <nav class="lang-nav" aria-label="Dil seçimi / Language selector">
+      <button type="button" class="lang-btn is-active" data-target="card-tr" aria-pressed="true">Türkçe</button>
+      <button type="button" class="lang-btn" data-target="card-en" aria-pressed="false">İngilizce</button>
+    </nav>
+
+    <!-- TÜRKÇE KART -->
+    <article id="card-tr" class="card is-highlighted" lang="tr">
+      <header>
+        <h1>ZİKİRMATİK DIGITAL</h1>
+        <h2>ABONELİK SÖZLEŞMESİ</h2>
+        <p class="meta"><strong>Son güncelleme:</strong> 20.12.2026</p>
+      </header>
+
+      <section aria-labelledby="tr-sec-1">
+        <h3 id="tr-sec-1">1. Taraflar</h3>
+        <p>İşbu Abonelik Sözleşmesi, Zikirmatik Digital uygulamasının geliştiricisi ve hizmet sağlayıcısı ile uygulama üzerinden ücretli abonelik satın alan kullanıcı arasında elektronik ortamda kurulmaktadır.</p>
+        <div class="info-box">
+          <p><strong>Hizmet Sağlayıcı:</strong> İbrahim Soner KAYMAZ</p>
+          <p><strong>Uygulama:</strong> Zikirmatik Digital</p>
+          <p><strong>E-posta:</strong> <a href="mailto:ibosoner@gmail.com">ibosoner@gmail.com</a></p>
+          <p><strong>Adres:</strong> [17913-19349-70691] e-tebliğ adresi</p>
+        </div>
+        <p>Bundan sonra hizmet sağlayıcı ve kullanıcı birlikte "Taraflar" olarak anılacaktır.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-2">
+        <h3 id="tr-sec-2">2. Sözleşmenin Konusu</h3>
+        <p>Bu sözleşmenin konusu, Zikirmatik Digital mobil uygulamasında sunulan ücretli abonelik paketlerinin kapsamını, kullanım koşullarını, ücretlendirme esaslarını ve tarafların hak ve yükümlülüklerini düzenlemektir.</p>
+        <p>Uygulama üzerinden satın alınan abonelikler, kullanıcılara seçtikleri paketin kapsamındaki ek özelliklerden yararlanma imkânı sağlar.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-3">
+        <h3 id="tr-sec-3">3. Abonelik Paketleri ve Ücretleri</h3>
+        <p>Zikirmatik Digital uygulamasında aşağıdaki abonelik paketleri sunulmaktadır:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Abonelik Paketi</th>
+              <th>Aylık Ücret</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Kalp</td>
+              <td>25 TL</td>
+            </tr>
+            <tr>
+              <td>Tesbih</td>
+              <td>50 TL</td>
+            </tr>
+            <tr>
+              <td>Gümüş</td>
+              <td>75 TL</td>
+            </tr>
+            <tr>
+              <td>Altın</td>
+              <td>100 TL</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Belirtilen ücretler mevcut paket fiyatlarıdır. Kullanıcının satın alma işlemi sırasında Google Play ödeme ekranında gördüğü güncel fiyat ve ödeme koşulları esas alınır.</p>
+        <p>Abonelik paketlerinin özellikleri ve avantajları uygulama içerisindeki ilgili abonelik bilgilendirme ekranında açıklanır.</p>
+        <p>Üst seviye abonelikler, ilgili paketin kapsamına göre alt seviyelerde sunulan avantajları da içerebilir.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-4">
+        <h3 id="tr-sec-4">4. Ödeme ve Abonelik İşlemleri</h3>
+        <p>Abonelik satın alma ve ödeme işlemleri Google Play altyapısı üzerinden gerçekleştirilir.</p>
+        <p>Hizmet sağlayıcı, kullanıcının ödeme kartı veya banka hesap bilgilerini doğrudan almaz ve saklamaz.</p>
+        <p>Satın alma işleminin başarılı olması ve Google Play tarafından doğrulanması sonrasında ilgili abonelik avantajları kullanıcının uygulamasında etkinleştirilir.</p>
+        <p>Ödeme işleminin başarısız olması, iptal edilmesi veya doğrulanamaması durumunda abonelik avantajları etkinleştirilmeyebilir.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-5">
+        <h3 id="tr-sec-5">5. Abonelik Süresi ve Yenileme</h3>
+        <p>Abonelik paketleri aylık dönemler üzerinden sunulur.</p>
+        <p>Google Play satın alma ekranında otomatik yenileme koşulu belirtilen abonelikler, kullanıcı tarafından iptal edilmediği sürece ilgili ödeme döneminin sonunda Google Play tarafından yenilenebilir.</p>
+        <p>Yenileme ücreti, yenileme tarihi ve geçerli ödeme koşulları Google Play tarafından kullanıcıya gösterilir.</p>
+        <p>Kullanıcı, satın alma öncesinde Google Play ödeme ekranında sunulan fiyat ve yenileme bilgilerini incelemekle yükümlüdür.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-6">
+        <h3 id="tr-sec-6">6. Abonelik İptali</h3>
+        <p>Kullanıcı, aboneliğini Google Play hesabındaki abonelik yönetimi bölümünden istediği zaman iptal edebilir.</p>
+        <p>Uygulamanın kaldırılması veya cihazdan silinmesi aboneliği otomatik olarak iptal etmez.</p>
+        <p>İptal işleminin ardından, Google Play tarafından aksi belirtilmediği sürece kullanıcı mevcut ödeme döneminin sonuna kadar satın aldığı abonelik avantajlarından yararlanmaya devam eder.</p>
+        <p>İptal işlemi, sonraki otomatik yenilemelerin durdurulmasını sağlar.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-7">
+        <h3 id="tr-sec-7">7. Cayma Hakkı ve Ücret İadesi</h3>
+        <p>Kullanıcının cayma hakkı ve ücret iadesine ilişkin talepleri, yürürlükteki tüketici mevzuatı ve Google Play'in ilgili ödeme ve iade prosedürleri çerçevesinde değerlendirilir.</p>
+        <p>Google Play üzerinden gerçekleştirilen satın alma işlemlerine ilişkin iade talepleri, Google Play'in ilgili başvuru kanalları üzerinden iletilebilir.</p>
+        <p>Yasal olarak sahip olunan tüketici hakları bu sözleşmeyle ortadan kaldırılamaz veya sınırlandırılamaz.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-8">
+        <h3 id="tr-sec-8">8. Hizmetin Sunulması</h3>
+        <p>Hizmet sağlayıcı, satın alınan abonelik paketinin avantajlarını uygulama içerisinde sunmak için gerekli teknik altyapıyı sağlamayı amaçlar.</p>
+        <p>Uygulamanın çalışmasını etkileyebilecek bakım, güncelleme, teknik arıza, internet bağlantısı sorunları veya hizmet sağlayıcının kontrolü dışındaki altyapı kesintileri nedeniyle hizmette geçici aksaklıklar yaşanabilir.</p>
+        <p>Hizmet sağlayıcı, kendi kusurundan kaynaklanan ve sözleşmede belirtilen hizmetin sunulamaması durumunda kullanıcının yürürlükteki mevzuattan doğan haklarını saklı tutar.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-9">
+        <h3 id="tr-sec-9">9. Kullanıcının Yükümlülükleri</h3>
+        <p>Kullanıcı;</p>
+        <ul>
+          <li>Uygulamayı hukuka ve kullanım amacına uygun şekilde kullanmayı,</li>
+          <li>Satın alma işlemlerini kendi Google Play hesabı üzerinden gerçekleştirmeyi,</li>
+          <li>Abonelik ve ödeme koşullarını satın alma öncesinde incelemeyi,</li>
+          <li>Uygulamanın güvenliğini veya işleyişini bozacak faaliyetlerde bulunmamayı</li>
+        </ul>
+        <p>kabul eder.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-10">
+        <h3 id="tr-sec-10">10. Kişisel Verilerin Korunması</h3>
+        <p>Abonelik işlemleri kapsamında işlenen kişisel veriler, yürürlükteki kişisel verilerin korunması mevzuatına uygun şekilde işlenir.</p>
+        <p>Kişisel verilerin işlenmesine ilişkin ayrıntılı bilgiler aşağıdaki sayfada yer alan KVKK Aydınlatma Metni'nde açıklanmıştır:</p>
+        <p><a href="https://ibosoner.github.io/zikirmatik-digital/aydinlatmametni/">https://ibosoner.github.io/zikirmatik-digital/aydinlatmametni/</a></p>
+        <p>Uygulamanın genel veri işleme ve gizlilik uygulamaları hakkında bilgi için Gizlilik Politikası incelenebilir:</p>
+        <p><a href="https://ibosoner.github.io/zikirmatik-digital/">https://ibosoner.github.io/zikirmatik-digital/</a></p>
+      </section>
+
+      <section aria-labelledby="tr-sec-11">
+        <h3 id="tr-sec-11">11. Uyuşmazlıkların Çözümü</h3>
+        <p>İşbu sözleşmeden kaynaklanan uyuşmazlıklarda Türkiye Cumhuriyeti mevzuatı uygulanır.</p>
+        <p>Kullanıcı, yürürlükteki mevzuat kapsamında parasal sınırlar ve görev kuralları çerçevesinde Tüketici Hakem Heyetlerine veya Tüketici Mahkemelerine başvurabilir.</p>
+      </section>
+
+      <section aria-labelledby="tr-sec-12">
+        <h3 id="tr-sec-12">12. Yürürlük ve Kabul</h3>
+        <p>Kullanıcı, Zikirmatik Digital uygulamasında abonelik satın alma işlemini gerçekleştirerek satın aldığı paketin özelliklerini, fiyatını ve Google Play ödeme ekranında gösterilen abonelik koşullarını kabul eder.</p>
+        <p>İşbu sözleşme, abonelik satın alma işleminin başarıyla tamamlanmasıyla yürürlüğe girer.</p>
+        <p>Sözleşmenin güncel bir örneğine uygulamanın Yasal Bilgilendirme bölümünden ulaşılabilir.</p>
+      </section>
+
+      <footer>
+        <p>Zikirmatik Digital — Yasal Bilgilendirme</p>
+      </footer>
+    </article>
+
+    <!-- İNGİLİZCE KART -->
+    <article id="card-en" class="card" lang="en">
+      <header>
+        <h1>ZİKİRMATİK DIGITAL</h1>
+        <h2>SUBSCRIPTION AGREEMENT</h2>
+        <p class="meta"><strong>Last updated:</strong> 20.12.2026</p>
+      </header>
+
+      <section aria-labelledby="en-sec-1">
+        <h3 id="en-sec-1">1. Parties</h3>
+        <p>This Subscription Agreement is entered into electronically between the developer and service provider of the Zikirmatik Digital application and the user who purchases a paid subscription through the application.</p>
+        <div class="info-box">
+          <p><strong>Service Provider:</strong> İbrahim Soner KAYMAZ</p>
+          <p><strong>Application:</strong> Zikirmatik Digital</p>
+          <p><strong>Email:</strong> <a href="mailto:ibosoner@gmail.com">ibosoner@gmail.com</a></p>
+          <p><strong>Address:</strong> [SERVICE PROVIDER NOTIFICATION ADDRESS]</p>
+        </div>
+        <p>Hereinafter, the service provider and the user shall be referred to collectively as the "Parties."</p>
+      </section>
+
+      <section aria-labelledby="en-sec-2">
+        <h3 id="en-sec-2">2. Subject of the Agreement</h3>
+        <p>The subject of this agreement is to govern the scope, terms of use, pricing principles, and the rights and obligations of the Parties regarding the paid subscription plans offered in the Zikirmatik Digital mobile application.</p>
+        <p>Subscriptions purchased through the application allow users to benefit from additional features within the scope of their selected plan.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-3">
+        <h3 id="en-sec-3">3. Subscription Plans and Fees</h3>
+        <p>The following subscription plans are offered in the Zikirmatik Digital application:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Subscription Plan</th>
+              <th>Monthly Fee</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Heart (Kalp)</td>
+              <td>25 TL</td>
+            </tr>
+            <tr>
+              <td>Tasbih (Tesbih)</td>
+              <td>50 TL</td>
+            </tr>
+            <tr>
+              <td>Silver (Gümüş)</td>
+              <td>75 TL</td>
+            </tr>
+            <tr>
+              <td>Gold (Altın)</td>
+              <td>100 TL</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>The fees stated above are current plan prices. The up-to-date price and payment terms displayed to the user on the Google Play payment screen at the time of purchase shall prevail.</p>
+        <p>The features and benefits of the subscription plans are described on the relevant subscription information screen within the application.</p>
+        <p>Higher-tier subscriptions may also include benefits offered at lower tiers, depending on the scope of the relevant plan.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-4">
+        <h3 id="en-sec-4">4. Payment and Subscription Transactions</h3>
+        <p>Subscription purchase and payment transactions are carried out through the Google Play infrastructure.</p>
+        <p>The service provider does not directly collect or store the user's payment card or bank account details.</p>
+        <p>Following successful completion and verification of the purchase by Google Play, the relevant subscription benefits are activated in the user's application.</p>
+        <p>If a payment fails, is canceled, or cannot be verified, subscription benefits may not be activated.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-5">
+        <h3 id="en-sec-5">5. Subscription Term and Renewal</h3>
+        <p>Subscription plans are offered on a monthly billing cycle.</p>
+        <p>Subscriptions for which auto-renewal is indicated on the Google Play purchase screen may be renewed by Google Play at the end of the relevant billing period unless canceled by the user.</p>
+        <p>The renewal fee, renewal date, and applicable payment terms are displayed to the user by Google Play.</p>
+        <p>The user is responsible for reviewing the pricing and renewal details presented on the Google Play payment screen prior to purchase.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-6">
+        <h3 id="en-sec-6">6. Subscription Cancellation</h3>
+        <p>The user may cancel their subscription at any time from the subscription management section of their Google Play account.</p>
+        <p>Uninstalling or deleting the application from a device does not automatically cancel a subscription.</p>
+        <p>After cancellation, unless otherwise stated by Google Play, the user continues to benefit from the purchased subscription features until the end of the current billing period.</p>
+        <p>Cancellation stops subsequent automatic renewals.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-7">
+        <h3 id="en-sec-7">7. Right of Withdrawal and Refunds</h3>
+        <p>User requests regarding the right of withdrawal and refunds are evaluated in accordance with applicable consumer legislation and Google Play's relevant payment and refund procedures.</p>
+        <p>Refund requests for purchases made through Google Play may be submitted via Google Play's applicable request channels.</p>
+        <p>Statutory consumer rights cannot be eliminated or restricted by this agreement.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-8">
+        <h3 id="en-sec-8">8. Provision of the Service</h3>
+        <p>The service provider aims to provide the technical infrastructure necessary to deliver the benefits of the purchased subscription plan within the application.</p>
+        <p>Temporary service disruptions may occur due to maintenance, updates, technical faults, internet connection issues, or infrastructure outages beyond the service provider's control that may affect the operation of the application.</p>
+        <p>Where the service specified in the agreement cannot be provided due to the service provider's own fault, the user's rights arising under applicable legislation remain reserved.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-9">
+        <h3 id="en-sec-9">9. User Obligations</h3>
+        <p>The user agrees to:</p>
+        <ul>
+          <li>Use the application in compliance with the law and its intended purpose,</li>
+          <li>Carry out purchases through their own Google Play account,</li>
+          <li>Review subscription and payment terms prior to purchase,</li>
+          <li>Refrain from activities that would compromise or disrupt the security or operation of the application.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="en-sec-10">
+        <h3 id="en-sec-10">10. Protection of Personal Data</h3>
+        <p>Personal data processed within the scope of subscription transactions is processed in accordance with applicable personal data protection legislation.</p>
+        <p>Detailed information regarding the processing of personal data is provided in the KVKK Privacy Notice available at the following page:</p>
+        <p><a href="https://ibosoner.github.io/zikirmatik-digital/aydinlatmametni/">https://ibosoner.github.io/zikirmatik-digital/aydinlatmametni/</a></p>
+        <p>For information about the application's general data processing and privacy practices, you may review the Privacy Policy:</p>
+        <p><a href="https://ibosoner.github.io/zikirmatik-digital/">https://ibosoner.github.io/zikirmatik-digital/</a></p>
+      </section>
+
+      <section aria-labelledby="en-sec-11">
+        <h3 id="en-sec-11">11. Dispute Resolution</h3>
+        <p>The laws of the Republic of Türkiye apply to disputes arising from this agreement.</p>
+        <p>Within the scope of applicable legislation, monetary thresholds, and jurisdiction rules, the user may apply to Consumer Arbitration Boards or Consumer Courts.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-12">
+        <h3 id="en-sec-12">12. Entry into Force and Acceptance</h3>
+        <p>By completing a subscription purchase in the Zikirmatik Digital application, the user accepts the features, price, and subscription terms displayed on the Google Play payment screen for the purchased plan.</p>
+        <p>This agreement enters into force upon successful completion of the subscription purchase.</p>
+        <p>A current copy of the agreement can be accessed in the Legal Information section of the application.</p>
+      </section>
+
+      <footer>
+        <p>Zikirmatik Digital — Legal Information</p>
+      </footer>
+    </article>
+  </div>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll(".lang-btn");
+      const cards = document.querySelectorAll(".card");
+      let highlightTimer = null;
+
+      function focusCard(targetId, buttonEl) {
+        const targetCard = document.getElementById(targetId);
+        if (!targetCard) return;
+
+        buttons.forEach((btn) => {
+          const active = btn === buttonEl;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-pressed", String(active));
+        });
+
+        cards.forEach((card) => card.classList.remove("is-highlighted"));
+        targetCard.classList.add("is-highlighted");
+
+        targetCard.scrollIntoView({ behavior: "smooth", block: "start" });
+
+        clearTimeout(highlightTimer);
+        highlightTimer = setTimeout(() => {
+          targetCard.classList.remove("is-highlighted");
+        }, 1600);
+      }
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          focusCard(btn.dataset.target, btn);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
