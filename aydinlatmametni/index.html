@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zikirmatik Digital - Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni</title>
+  <title>Zikirmatik Digital - KVKK Aydınlatma Metni / Privacy Notice</title>
   <style>
     :root {
       --bg: #f6f7f9;
@@ -12,26 +12,76 @@
       --muted: #4b5563;
       --border: #e5e7eb;
       --accent: #0f766e;
+      --accent-soft: #e6f4f1;
     }
     * {
       box-sizing: border-box;
     }
+    html {
+      scroll-behavior: smooth;
+    }
     body {
       margin: 0;
-      padding: 2rem 1rem;
+      padding: 2rem 1rem 3rem;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       line-height: 1.7;
       color: var(--text);
       background: var(--bg);
     }
-    main {
+    .page-wrap {
       max-width: 860px;
       margin: 0 auto;
+    }
+    .lang-nav {
+      position: sticky;
+      top: 0.75rem;
+      z-index: 20;
+      display: flex;
+      gap: 0.6rem;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.45rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+    }
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 0.55rem 1.35rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .lang-btn:hover {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .lang-btn.is-active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .card {
+      scroll-margin-top: 5.2rem;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 2.5rem 2rem;
       box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card + .card {
+      margin-top: 2rem;
+    }
+    .card.is-highlighted {
+      border-color: var(--accent);
+      box-shadow: 0 8px 28px rgba(15, 118, 110, 0.14);
     }
     header {
       border-bottom: 1px solid var(--border);
@@ -93,7 +143,7 @@
       color: var(--muted);
     }
     @media (max-width: 600px) {
-      main {
+      .card {
         padding: 1.5rem 1.1rem;
       }
       h1 {
@@ -103,145 +153,328 @@
   </style>
 </head>
 <body>
-  <main id="kvkk-aydinlatma-metni">
-    <header>
-      <h1>ZİKİRMATİK DIGITAL</h1>
-      <h2>KİŞİSEL VERİLERİN İŞLENMESİNE İLİŞKİN AYDINLATMA METNİ</h2>
-      <p class="meta"><strong>Son güncelleme:</strong> 27.11.2026</p>
-    </header>
+  <div class="page-wrap">
+    <nav class="lang-nav" aria-label="Dil seçimi / Language selector">
+      <button type="button" class="lang-btn is-active" data-target="card-tr" aria-pressed="true">Türkçe</button>
+      <button type="button" class="lang-btn" data-target="card-en" aria-pressed="false">İngilizce</button>
+    </nav>
 
-    <section aria-labelledby="sec-1">
-      <h3 id="sec-1">1. Veri Sorumlusunun Kimliği</h3>
-      <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında kişisel verileriniz, veri sorumlusu sıfatıyla;</p>
-      <div class="info-box">
-        <p><strong>Veri Sorumlusu:</strong> İbrahim Soner KAYMAZ</p>
-        <p><strong>İletişim e-posta adresi:</strong> <a href="mailto:ibosoner@gmail.com">ibosoner@gmail.com</a></p>
-        <p><strong>Uygulama:</strong> Zikirmatik Digital</p>
-      </div>
-      <p>tarafından, aşağıda açıklanan amaçlar ve hukuki sebepler doğrultusunda işlenebilmektedir.</p>
-    </section>
+    <!-- TÜRKÇE KART -->
+    <article id="card-tr" class="card is-highlighted" lang="tr">
+      <header>
+        <h1>ZİKİRMATİK DIGITAL</h1>
+        <h2>KİŞİSEL VERİLERİN İŞLENMESİNE İLİŞKİN AYDINLATMA METNİ</h2>
+        <p class="meta"><strong>Son güncelleme:</strong> 27.11.2026</p>
+      </header>
 
-    <section aria-labelledby="sec-2">
-      <h3 id="sec-2">2. İşlenen Kişisel Veriler</h3>
-      <p>Zikirmatik Digital uygulamasının kullanımı sırasında, uygulamanın özelliklerine bağlı olarak aşağıdaki veri kategorileri işlenebilir:</p>
+      <section aria-labelledby="tr-sec-1">
+        <h3 id="tr-sec-1">1. Veri Sorumlusunun Kimliği</h3>
+        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında kişisel verileriniz, veri sorumlusu sıfatıyla;</p>
+        <div class="info-box">
+          <p><strong>Veri Sorumlusu:</strong> İbrahim Soner KAYMAZ</p>
+          <p><strong>İletişim e-posta adresi:</strong> <a href="mailto:ibosoner@gmail.com">ibosoner@gmail.com</a></p>
+          <p><strong>Uygulama:</strong> Zikirmatik Digital</p>
+        </div>
+        <p>tarafından, aşağıda açıklanan amaçlar ve hukuki sebepler doğrultusunda işlenebilmektedir.</p>
+      </section>
 
-      <p class="sub-heading">A. Uygulama kullanım ve kullanıcı tarafından oluşturulan veriler</p>
-      <ul>
-        <li>Kullanıcının uygulamaya kaydettiği zikir kayıtları ve zikir geçmişi.</li>
-        <li>Kullanıcının oluşturduğu zikir grupları ve ilgili kayıtlar.</li>
-        <li>Hatırlatma tercihleri ve bildirim ayarları.</li>
-        <li>Uygulama tercihleri ve ayar bilgileri.</li>
-        <li>Kullanıcının uygulama içinde oluşturduğu diğer kayıtlar.</li>
-      </ul>
-      <p>Bu verilerin bir bölümü uygulamanın çalışması için cihazdaki yerel veritabanlarında ve uygulama tercih alanlarında saklanır.</p>
+      <section aria-labelledby="tr-sec-2">
+        <h3 id="tr-sec-2">2. İşlenen Kişisel Veriler</h3>
+        <p>Zikirmatik Digital uygulamasının kullanımı sırasında, uygulamanın özelliklerine bağlı olarak aşağıdaki veri kategorileri işlenebilir:</p>
 
-      <p class="sub-heading">B. Yedekleme verileri</p>
-      <p>Kullanıcının yedekleme özelliklerini kullanması hâlinde, yedekleme kapsamına giren uygulama kayıtları yedek dosyalarında bulunabilir. Android işletim sisteminin otomatik yedekleme özellikleri de cihaz ve sistem ayarlarına bağlı olarak devreye girebilir.</p>
+        <p class="sub-heading">A. Uygulama kullanım ve kullanıcı tarafından oluşturulan veriler</p>
+        <ul>
+          <li>Kullanıcının uygulamaya kaydettiği zikir kayıtları ve zikir geçmişi.</li>
+          <li>Kullanıcının oluşturduğu zikir grupları ve ilgili kayıtlar.</li>
+          <li>Hatırlatma tercihleri ve bildirim ayarları.</li>
+          <li>Uygulama tercihleri ve ayar bilgileri.</li>
+          <li>Kullanıcının uygulama içinde oluşturduğu diğer kayıtlar.</li>
+        </ul>
+        <p>Bu verilerin bir bölümü uygulamanın çalışması için cihazdaki yerel veritabanlarında ve uygulama tercih alanlarında saklanır.</p>
 
-      <p class="sub-heading">C. Abonelik ve satın alma doğrulama verileri</p>
-      <p>Google Play üzerinden gerçekleştirilen uygulama içi abonelik işlemlerinin doğrulanması ve abonelik haklarının yönetilmesi amacıyla satın alma doğrulama bilgileri işlenebilir.</p>
-      <p>Bu kapsamda, satın alma belirteci (purchase token), ürün ve abonelik durumu bilgileri gibi doğrulama verileri ilgili hizmetler aracılığıyla işlenebilir.</p>
-      <p>Ödeme kartı ve banka hesap bilgileri uygulama tarafından alınmaz; ödeme işlemleri Google Play'in ödeme altyapısı üzerinden yürütülür.</p>
+        <p class="sub-heading">B. Yedekleme verileri</p>
+        <p>Kullanıcının yedekleme özelliklerini kullanması hâlinde, yedekleme kapsamına giren uygulama kayıtları yedek dosyalarında bulunabilir. Android işletim sisteminin otomatik yedekleme özellikleri de cihaz ve sistem ayarlarına bağlı olarak devreye girebilir.</p>
 
-      <p class="sub-heading">D. Reklam ve teknik veriler</p>
-      <p>Uygulamada reklam sunulması ve reklam tercihlerinin yönetilmesi amacıyla Google AdMob ve ilgili Google hizmetleri kullanılabilir.</p>
-      <p>Bu hizmetler kapsamında cihaz tanımlayıcıları, reklam kimliği, reklam etkileşimleri ve teknik kullanım verileri, ilgili hizmetlerin çalışma şekline ve kullanıcının tercihlerine bağlı olarak işlenebilir.</p>
-    </section>
+        <p class="sub-heading">C. Abonelik ve satın alma doğrulama verileri</p>
+        <p>Google Play üzerinden gerçekleştirilen uygulama içi abonelik işlemlerinin doğrulanması ve abonelik haklarının yönetilmesi amacıyla satın alma doğrulama bilgileri işlenebilir.</p>
+        <p>Bu kapsamda, satın alma belirteci (purchase token), ürün ve abonelik durumu bilgileri gibi doğrulama verileri ilgili hizmetler aracılığıyla işlenebilir.</p>
+        <p>Ödeme kartı ve banka hesap bilgileri uygulama tarafından alınmaz; ödeme işlemleri Google Play'in ödeme altyapısı üzerinden yürütülür.</p>
 
-    <section aria-labelledby="sec-3">
-      <h3 id="sec-3">3. Kişisel Verilerin İşlenme Amaçları</h3>
-      <p>Kişisel verileriniz aşağıdaki amaçlarla işlenebilir:</p>
-      <ul>
-        <li>Uygulamanın temel işlevlerinin sunulması.</li>
-        <li>Zikir kayıtlarının, geçmişinin ve gruplarının yönetilmesi.</li>
-        <li>Hatırlatma ve bildirim özelliklerinin çalıştırılması.</li>
-        <li>Kullanıcı tercih ve ayarlarının saklanması.</li>
-        <li>Kullanıcının oluşturduğu verilerin yedeklenmesi ve geri yüklenmesi.</li>
-        <li>Uygulama içi satın alma ve abonelik işlemlerinin doğrulanması.</li>
-        <li>Satın alınan abonelik haklarının kontrol edilmesi ve etkinleştirilmesi.</li>
-        <li>Uygulama güvenliğinin sağlanması ve kötüye kullanımın önlenmesi.</li>
-        <li>Reklamların sunulması ve reklam tercihlerinin uygulanması.</li>
-        <li>Mevzuattan kaynaklanan yükümlülüklerin yerine getirilmesi.</li>
-      </ul>
-    </section>
+        <p class="sub-heading">D. Reklam ve teknik veriler</p>
+        <p>Uygulamada reklam sunulması ve reklam tercihlerinin yönetilmesi amacıyla Google AdMob ve ilgili Google hizmetleri kullanılabilir.</p>
+        <p>Bu hizmetler kapsamında cihaz tanımlayıcıları, reklam kimliği, reklam etkileşimleri ve teknik kullanım verileri, ilgili hizmetlerin çalışma şekline ve kullanıcının tercihlerine bağlı olarak işlenebilir.</p>
+      </section>
 
-    <section aria-labelledby="sec-4">
-      <h3 id="sec-4">4. Kişisel Verilerin Aktarılabileceği Taraflar</h3>
-      <p>Kişisel verileriniz, yukarıda belirtilen amaçlarla ve gerekli olduğu ölçüde aşağıdaki hizmet sağlayıcılarıyla paylaşılabilir:</p>
-      <ul>
-        <li><strong>Google Play:</strong> Uygulama içi satın alma, ödeme ve abonelik işlemlerinin yürütülmesi.</li>
-        <li><strong>Google Cloud ve ilgili doğrulama altyapıları:</strong> Abonelik satın alma bilgilerinin doğrulanması ve abonelik durumlarının kontrol edilmesi.</li>
-        <li><strong>Google AdMob ve ilgili Google hizmetleri:</strong> Reklamların sunulması, reklam tercihlerinin yönetilmesi ve reklam hizmetlerinin sağlanması.</li>
-        <li><strong>İlgili teknik hizmet sağlayıcıları:</strong> Uygulamanın çalışması, güvenliğinin sağlanması ve teknik hizmetlerin yürütülmesi için gerekli olduğu ölçüde.</li>
-      </ul>
-      <p>Bu hizmet sağlayıcıların kullandığı altyapılara bağlı olarak kişisel veriler yurt içinde veya yurt dışında işlenebilir ya da aktarılabilir. Yurt dışına aktarım söz konusu olduğunda, aktarımın kapsamı ve hukuki dayanağı yürürlükteki KVKK hükümlerine göre değerlendirilir.</p>
-    </section>
+      <section aria-labelledby="tr-sec-3">
+        <h3 id="tr-sec-3">3. Kişisel Verilerin İşlenme Amaçları</h3>
+        <p>Kişisel verileriniz aşağıdaki amaçlarla işlenebilir:</p>
+        <ul>
+          <li>Uygulamanın temel işlevlerinin sunulması.</li>
+          <li>Zikir kayıtlarının, geçmişinin ve gruplarının yönetilmesi.</li>
+          <li>Hatırlatma ve bildirim özelliklerinin çalıştırılması.</li>
+          <li>Kullanıcı tercih ve ayarlarının saklanması.</li>
+          <li>Kullanıcının oluşturduğu verilerin yedeklenmesi ve geri yüklenmesi.</li>
+          <li>Uygulama içi satın alma ve abonelik işlemlerinin doğrulanması.</li>
+          <li>Satın alınan abonelik haklarının kontrol edilmesi ve etkinleştirilmesi.</li>
+          <li>Uygulama güvenliğinin sağlanması ve kötüye kullanımın önlenmesi.</li>
+          <li>Reklamların sunulması ve reklam tercihlerinin uygulanması.</li>
+          <li>Mevzuattan kaynaklanan yükümlülüklerin yerine getirilmesi.</li>
+        </ul>
+      </section>
 
-    <section aria-labelledby="sec-5">
-      <h3 id="sec-5">5. Kişisel Verilerin Toplanma Yöntemi ve Hukuki Sebepleri</h3>
-      <p>Kişisel verileriniz;</p>
-      <ul>
-        <li>Uygulamayı kullanmanız,</li>
-        <li>Uygulama içerisinde kayıt oluşturmanız,</li>
-        <li>Hatırlatma ve diğer özellikleri kullanmanız,</li>
-        <li>Yedekleme ve geri yükleme işlemleri gerçekleştirmeniz,</li>
-        <li>Google Play üzerinden satın alma veya abonelik işlemi yapmanız,</li>
-        <li>Reklam hizmetlerinin çalışması</li>
-      </ul>
-      <p>yoluyla elektronik ortamda otomatik veya kısmen otomatik yöntemlerle elde edilebilir.</p>
-      <p>Kişisel veriler, işleme faaliyetine göre KVKK'nın 5. maddesinde belirtilen aşağıdaki hukuki sebeplere dayanılarak işlenebilir:</p>
-      <ul>
-        <li>Bir sözleşmenin kurulması veya ifasıyla doğrudan doğruya ilgili olması kaydıyla gerekli olması.</li>
-        <li>Veri sorumlusunun hukuki yükümlülüğünü yerine getirebilmesi için zorunlu olması.</li>
-        <li>Bir hakkın tesisi, kullanılması veya korunması için veri işlemenin zorunlu olması.</li>
-        <li>İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla veri sorumlusunun meşru menfaatleri için veri işlemenin zorunlu olması.</li>
-        <li>İlgili kişinin açık rızasının gerektiği durumlarda açık rızasının bulunması.</li>
-      </ul>
-      <p>Her veri işleme faaliyeti bakımından uygulanacak hukuki sebep, ilgili faaliyetin niteliğine göre belirlenir.</p>
-    </section>
+      <section aria-labelledby="tr-sec-4">
+        <h3 id="tr-sec-4">4. Kişisel Verilerin Aktarılabileceği Taraflar</h3>
+        <p>Kişisel verileriniz, yukarıda belirtilen amaçlarla ve gerekli olduğu ölçüde aşağıdaki hizmet sağlayıcılarıyla paylaşılabilir:</p>
+        <ul>
+          <li><strong>Google Play:</strong> Uygulama içi satın alma, ödeme ve abonelik işlemlerinin yürütülmesi.</li>
+          <li><strong>Google Cloud ve ilgili doğrulama altyapıları:</strong> Abonelik satın alma bilgilerinin doğrulanması ve abonelik durumlarının kontrol edilmesi.</li>
+          <li><strong>Google AdMob ve ilgili Google hizmetleri:</strong> Reklamların sunulması, reklam tercihlerinin yönetilmesi ve reklam hizmetlerinin sağlanması.</li>
+          <li><strong>İlgili teknik hizmet sağlayıcıları:</strong> Uygulamanın çalışması, güvenliğinin sağlanması ve teknik hizmetlerin yürütülmesi için gerekli olduğu ölçüde.</li>
+        </ul>
+        <p>Bu hizmet sağlayıcıların kullandığı altyapılara bağlı olarak kişisel veriler yurt içinde veya yurt dışında işlenebilir ya da aktarılabilir. Yurt dışına aktarım söz konusu olduğunda, aktarımın kapsamı ve hukuki dayanağı yürürlükteki KVKK hükümlerine göre değerlendirilir.</p>
+      </section>
 
-    <section aria-labelledby="sec-6">
-      <h3 id="sec-6">6. Kişisel Verilerin Saklanması ve Güvenliği</h3>
-      <p>Uygulama verilerinin bir bölümü kullanıcının kendi cihazında saklanır. Yedekleme işlemleri, işletim sistemi özellikleri ve kullanıcının tercihleri doğrultusunda ayrıca gerçekleşebilir.</p>
-      <p>Abonelik doğrulama ve reklam hizmetleri kapsamında ilgili hizmet sağlayıcıların sistemlerinde teknik veriler işlenebilir.</p>
-      <p>Kişisel veriler, işlenme amaçları için gerekli olan süre boyunca ve ilgili mevzuatta öngörülen saklama süreleri çerçevesinde muhafaza edilir. Saklama amacı ortadan kalktığında, ilgili mevzuat hükümlerine uygun şekilde silinir, yok edilir veya anonim hâle getirilir.</p>
-      <p>Kişisel verilerin güvenliğini sağlamak amacıyla makul teknik ve idari tedbirler uygulanır.</p>
-    </section>
+      <section aria-labelledby="tr-sec-5">
+        <h3 id="tr-sec-5">5. Kişisel Verilerin Toplanma Yöntemi ve Hukuki Sebepleri</h3>
+        <p>Kişisel verileriniz;</p>
+        <ul>
+          <li>Uygulamayı kullanmanız,</li>
+          <li>Uygulama içerisinde kayıt oluşturmanız,</li>
+          <li>Hatırlatma ve diğer özellikleri kullanmanız,</li>
+          <li>Yedekleme ve geri yükleme işlemleri gerçekleştirmeniz,</li>
+          <li>Google Play üzerinden satın alma veya abonelik işlemi yapmanız,</li>
+          <li>Reklam hizmetlerinin çalışması</li>
+        </ul>
+        <p>yoluyla elektronik ortamda otomatik veya kısmen otomatik yöntemlerle elde edilebilir.</p>
+        <p>Kişisel veriler, işleme faaliyetine göre KVKK'nın 5. maddesinde belirtilen aşağıdaki hukuki sebeplere dayanılarak işlenebilir:</p>
+        <ul>
+          <li>Bir sözleşmenin kurulması veya ifasıyla doğrudan doğruya ilgili olması kaydıyla gerekli olması.</li>
+          <li>Veri sorumlusunun hukuki yükümlülüğünü yerine getirebilmesi için zorunlu olması.</li>
+          <li>Bir hakkın tesisi, kullanılması veya korunması için veri işlemenin zorunlu olması.</li>
+          <li>İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla veri sorumlusunun meşru menfaatleri için veri işlemenin zorunlu olması.</li>
+          <li>İlgili kişinin açık rızasının gerektiği durumlarda açık rızasının bulunması.</li>
+        </ul>
+        <p>Her veri işleme faaliyeti bakımından uygulanacak hukuki sebep, ilgili faaliyetin niteliğine göre belirlenir.</p>
+      </section>
 
-    <section aria-labelledby="sec-7">
-      <h3 id="sec-7">7. İlgili Kişinin KVKK Kapsındaki Hakları</h3>
-      <p>KVKK'nın 11. maddesi kapsamında kişisel verilerinizle ilgili olarak;</p>
-      <ul>
-        <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme,</li>
-        <li>İşlenmişse buna ilişkin bilgi talep etme,</li>
-        <li>İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
-        <li>Yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri öğrenme,</li>
-        <li>Eksik veya yanlış işlenmişse düzeltilmesini isteme,</li>
-        <li>KVKK'nın 7. maddesinde öngörülen şartlar çerçevesinde silinmesini veya yok edilmesini isteme,</li>
-        <li>Düzeltme veya silme işlemlerinin aktarıldığı üçüncü kişilere bildirilmesini isteme,</li>
-        <li>Münhasıran otomatik sistemler vasıtasıyla analiz edilmesi nedeniyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme,</li>
-        <li>Kanuna aykırı veri işlenmesi nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme</li>
-      </ul>
-      <p>haklarına sahipsiniz.</p>
-    </section>
+      <section aria-labelledby="tr-sec-6">
+        <h3 id="tr-sec-6">6. Kişisel Verilerin Saklanması ve Güvenliği</h3>
+        <p>Uygulama verilerinin bir bölümü kullanıcının kendi cihazında saklanır. Yedekleme işlemleri, işletim sistemi özellikleri ve kullanıcının tercihleri doğrultusunda ayrıca gerçekleşebilir.</p>
+        <p>Abonelik doğrulama ve reklam hizmetleri kapsamında ilgili hizmet sağlayıcıların sistemlerinde teknik veriler işlenebilir.</p>
+        <p>Kişisel veriler, işlenme amaçları için gerekli olan süre boyunca ve ilgili mevzuatta öngörülen saklama süreleri çerçevesinde muhafaza edilir. Saklama amacı ortadan kalktığında, ilgili mevzuat hükümlerine uygun şekilde silinir, yok edilir veya anonim hâle getirilir.</p>
+        <p>Kişisel verilerin güvenliğini sağlamak amacıyla makul teknik ve idari tedbirler uygulanır.</p>
+      </section>
 
-    <section aria-labelledby="sec-8">
-      <h3 id="sec-8">8. Başvuru ve İletişim</h3>
-      <p>KVKK kapsamındaki haklarınızı kullanmak ve kişisel verilerinizle ilgili taleplerinizi iletmek için aşağıdaki iletişim adresini kullanabilirsiniz:</p>
-      <p><strong>E-posta:</strong> <a href="mailto:ibosoner@gmail.com">ibosoner@gmail.com</a></p>
-      <p>Başvurularınız, KVKK ve ilgili mevzuatta belirtilen usul ve esaslar çerçevesinde değerlendirilerek sonuçlandırılır.</p>
-    </section>
+      <section aria-labelledby="tr-sec-7">
+        <h3 id="tr-sec-7">7. İlgili Kişinin KVKK Kapsındaki Hakları</h3>
+        <p>KVKK'nın 11. maddesi kapsamında kişisel verilerinizle ilgili olarak;</p>
+        <ul>
+          <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme,</li>
+          <li>İşlenmişse buna ilişkin bilgi talep etme,</li>
+          <li>İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
+          <li>Yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri öğrenme,</li>
+          <li>Eksik veya yanlış işlenmişse düzeltilmesini isteme,</li>
+          <li>KVKK'nın 7. maddesinde öngörülen şartlar çerçevesinde silinmesini veya yok edilmesini isteme,</li>
+          <li>Düzeltme veya silme işlemlerinin aktarıldığı üçüncü kişilere bildirilmesini isteme,</li>
+          <li>Münhasıran otomatik sistemler vasıtasıyla analiz edilmesi nedeniyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme,</li>
+          <li>Kanuna aykırı veri işlenmesi nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme</li>
+        </ul>
+        <p>haklarına sahipsiniz.</p>
+      </section>
 
-    <section aria-labelledby="sec-9">
-      <h3 id="sec-9">9. Güncellemeler</h3>
-      <p>Bu aydınlatma metni, uygulamanın özelliklerinde, kişisel veri işleme faaliyetlerinde veya ilgili mevzuatta meydana gelebilecek değişiklikler doğrultusunda güncellenebilir.</p>
-      <p>Güncel metin, Zikirmatik Digital uygulamasının yasal bilgilendirme bölümünde ve aşağıdaki internet adresinde yayımlanır:</p>
-      <p><a href="https://ibosoner.github.io/zikirmatik-digital/aydinlatmametni">https://ibosoner.github.io/zikirmatik-digital/aydinlatmametni</a></p>
-    </section>
+      <section aria-labelledby="tr-sec-8">
+        <h3 id="tr-sec-8">8. Başvuru ve İletişim</h3>
+        <p>KVKK kapsamındaki haklarınızı kullanmak ve kişisel verilerinizle ilgili taleplerinizi iletmek için aşağıdaki iletişim adresini kullanabilirsiniz:</p>
+        <p><strong>E-posta:</strong> <a href="mailto:ibosoner@gmail.com">ibosoner@gmail.com</a></p>
+        <p>Başvurularınız, KVKK ve ilgili mevzuatta belirtilen usul ve esaslar çerçevesinde değerlendirilerek sonuçlandırılır.</p>
+      </section>
 
-    <footer>
-      <p>Zikirmatik Digital — Yasal Bilgilendirme</p>
-    </footer>
-  </main>
+      <section aria-labelledby="tr-sec-9">
+        <h3 id="tr-sec-9">9. Güncellemeler</h3>
+        <p>Bu aydınlatma metni, uygulamanın özelliklerinde, kişisel veri işleme faaliyetlerinde veya ilgili mevzuatta meydana gelebilecek değişiklikler doğrultusunda güncellenebilir.</p>
+        <p>Güncel metin, Zikirmatik Digital uygulamasının yasal bilgilendirme bölümünde ve aşağıdaki internet adresinde yayımlanır:</p>
+        <p><a href="https://ibosoner.github.io/zikirmatik-digital/aydinlatmametni">https://ibosoner.github.io/zikirmatik-digital/aydinlatmametni</a></p>
+      </section>
+
+      <footer>
+        <p>Zikirmatik Digital — Yasal Bilgilendirme</p>
+      </footer>
+    </article>
+
+    <!-- İNGİLİZCE KART -->
+    <article id="card-en" class="card" lang="en">
+      <header>
+        <h1>ZİKİRMATİK DIGITAL</h1>
+        <h2>PRIVACY NOTICE REGARDING THE PROCESSING OF PERSONAL DATA</h2>
+        <p class="meta"><strong>Last updated:</strong> 27.11.2026</p>
+      </header>
+
+      <section aria-labelledby="en-sec-1">
+        <h3 id="en-sec-1">1. Identity of the Data Controller</h3>
+        <p>Within the scope of Law No. 6698 on the Protection of Personal Data ("KVKK"), your personal data may be processed, acting as data controller, by:</p>
+        <div class="info-box">
+          <p><strong>Data Controller:</strong> İbrahim Soner KAYMAZ</p>
+          <p><strong>Contact email address:</strong> <a href="mailto:ibosoner@gmail.com">ibosoner@gmail.com</a></p>
+          <p><strong>Application:</strong> Zikirmatik Digital</p>
+        </div>
+        <p>in accordance with the purposes and legal grounds set forth below.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-2">
+        <h3 id="en-sec-2">2. Personal Data Processed</h3>
+        <p>During the use of the Zikirmatik Digital application, depending on the features of the app, the following categories of data may be processed:</p>
+
+        <p class="sub-heading">A. App usage and user-generated data</p>
+        <ul>
+          <li>Dhikr records and dhikr history saved by the user in the app.</li>
+          <li>Dhikr groups created by the user and related records.</li>
+          <li>Reminder preferences and notification settings.</li>
+          <li>App preferences and configuration data.</li>
+          <li>Other records created by the user within the app.</li>
+        </ul>
+        <p>Part of this data is stored in local databases and preference storage on the device for the app to function.</p>
+
+        <p class="sub-heading">B. Backup data</p>
+        <p>If the user uses backup features, app records within the backup scope may be included in backup files. Android's automatic backup features may also run depending on device and system settings.</p>
+
+        <p class="sub-heading">C. Subscription and purchase verification data</p>
+        <p>Purchase verification information may be processed to verify in-app subscription transactions made through Google Play and manage subscription entitlements.</p>
+        <p>In this context, verification data such as purchase tokens, product details, and subscription status information may be processed through the relevant services.</p>
+        <p>Payment card and bank account details are not collected by the app; payments are handled through Google Play's billing infrastructure.</p>
+
+        <p class="sub-heading">D. Advertising and technical data</p>
+        <p>Google AdMob and related Google services may be used to serve ads and manage ad preferences within the app.</p>
+        <p>Under these services, device identifiers, advertising IDs, ad interactions, and technical usage data may be processed depending on how the services operate and the user's preferences.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-3">
+        <h3 id="en-sec-3">3. Purposes of Processing Personal Data</h3>
+        <p>Your personal data may be processed for the following purposes:</p>
+        <ul>
+          <li>Providing the core functionality of the application.</li>
+          <li>Managing dhikr records, history, and groups.</li>
+          <li>Running reminder and notification features.</li>
+          <li>Storing user preferences and settings.</li>
+          <li>Backing up and restoring user-created data.</li>
+          <li>Verifying in-app purchase and subscription transactions.</li>
+          <li>Checking and activating purchased subscription entitlements.</li>
+          <li>Ensuring application security and preventing misuse.</li>
+          <li>Serving advertisements and applying ad preferences.</li>
+          <li>Fulfilling obligations arising from applicable legislation.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="en-sec-4">
+        <h3 id="en-sec-4">4. Parties to Whom Personal Data May Be Transferred</h3>
+        <p>For the purposes stated above and to the extent necessary, your personal data may be shared with the following service providers:</p>
+        <ul>
+          <li><strong>Google Play:</strong> Executing in-app purchases, billing, and subscription transactions.</li>
+          <li><strong>Google Cloud and related verification infrastructures:</strong> Verifying subscription purchase details and checking subscription statuses.</li>
+          <li><strong>Google AdMob and related Google services:</strong> Serving ads, managing ad preferences, and providing advertising services.</li>
+          <li><strong>Relevant technical service providers:</strong> To the extent necessary for the app to operate, remain secure, and receive technical support.</li>
+        </ul>
+        <p>Depending on the infrastructure used by these service providers, personal data may be processed or transferred domestically or abroad. Where a transfer abroad occurs, its scope and legal basis are evaluated in accordance with applicable KVKK provisions.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-5">
+        <h3 id="en-sec-5">5. Collection Method and Legal Grounds</h3>
+        <p>Your personal data may be collected electronically, by automated or partially automated means, through:</p>
+        <ul>
+          <li>Using the application,</li>
+          <li>Creating records inside the application,</li>
+          <li>Using reminders and other features,</li>
+          <li>Performing backup and restore operations,</li>
+          <li>Making a purchase or subscription on Google Play,</li>
+          <li>Operation of advertising services.</li>
+        </ul>
+        <p>Depending on the processing activity, personal data may be processed based on the following legal grounds set out in Article 5 of the KVKK:</p>
+        <ul>
+          <li>Necessity directly related to the establishment or performance of a contract.</li>
+          <li>Necessity for fulfilling a legal obligation of the data controller.</li>
+          <li>Necessity for establishing, exercising, or protecting a right.</li>
+          <li>Necessity for the legitimate interests of the data controller, provided it does not harm the fundamental rights and freedoms of the data subject.</li>
+          <li>Explicit consent of the data subject, where required.</li>
+        </ul>
+        <p>The applicable legal ground for each processing activity is determined according to the nature of that activity.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-6">
+        <h3 id="en-sec-6">6. Storage and Security of Personal Data</h3>
+        <p>Part of the application data is stored on the user's own device. Backups may also occur separately in line with operating system features and user preferences.</p>
+        <p>Technical data may be processed in the systems of relevant service providers within the scope of subscription verification and advertising services.</p>
+        <p>Personal data is retained for as long as necessary for the processing purposes and within retention periods prescribed by applicable legislation. Once the retention purpose ceases, it is deleted, destroyed, or anonymized in accordance with applicable law.</p>
+        <p>Reasonable technical and administrative measures are implemented to protect personal data.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-7">
+        <h3 id="en-sec-7">7. Rights of the Data Subject Under KVKK</h3>
+        <p>Pursuant to Article 11 of the KVKK, regarding your personal data, you have the right to:</p>
+        <ul>
+          <li>Learn whether your personal data is processed,</li>
+          <li>Request information if it has been processed,</li>
+          <li>Learn the purpose of processing and whether it is used in accordance with that purpose,</li>
+          <li>Learn the third parties to whom it is transferred domestically or abroad,</li>
+          <li>Request correction if it is incomplete or inaccurately processed,</li>
+          <li>Request deletion or destruction under the conditions set forth in Article 7 of the KVKK,</li>
+          <li>Request notification of correction or deletion to third parties to whom the data was transferred,</li>
+          <li>Object to an outcome against you arising from analysis exclusively via automated systems,</li>
+          <li>Request compensation for damages if you suffer loss due to unlawful processing.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="en-sec-8">
+        <h3 id="en-sec-8">8. Applications and Contact</h3>
+        <p>To exercise your rights under the KVKK and submit requests regarding your personal data, you may use the following contact address:</p>
+        <p><strong>Email:</strong> <a href="mailto:ibosoner@gmail.com">ibosoner@gmail.com</a></p>
+        <p>Your applications are evaluated and concluded in accordance with the procedures and principles set forth in the KVKK and relevant legislation.</p>
+      </section>
+
+      <section aria-labelledby="en-sec-9">
+        <h3 id="en-sec-9">9. Updates</h3>
+        <p>This notice may be updated in line with changes to the application's features, personal data processing activities, or relevant legislation.</p>
+        <p>The current text is published in the legal information section of the Zikirmatik Digital application and at the following web address:</p>
+        <p><a href="https://ibosoner.github.io/zikirmatik-digital/aydinlatmametni">https://ibosoner.github.io/zikirmatik-digital/aydinlatmametni</a></p>
+      </section>
+
+      <footer>
+        <p>Zikirmatik Digital — Legal Information</p>
+      </footer>
+    </article>
+  </div>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll(".lang-btn");
+      const cards = document.querySelectorAll(".card");
+      let highlightTimer = null;
+
+      function focusCard(targetId, buttonEl) {
+        const targetCard = document.getElementById(targetId);
+        if (!targetCard) return;
+
+        buttons.forEach((btn) => {
+          const active = btn === buttonEl;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-pressed", String(active));
+        });
+
+        cards.forEach((card) => card.classList.remove("is-highlighted"));
+        targetCard.classList.add("is-highlighted");
+
+        targetCard.scrollIntoView({ behavior: "smooth", block: "start" });
+
+        clearTimeout(highlightTimer);
+        highlightTimer = setTimeout(() => {
+          targetCard.classList.remove("is-highlighted");
+        }, 1600);
+      }
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          focusCard(btn.dataset.target, btn);
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
